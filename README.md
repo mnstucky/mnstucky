@@ -1,6 +1,6 @@
 # Hi, I'm Matt. 👋
 
-- 🔭 I’m a senior software engineer currently working on building banking software in **.NET, C#, and SQL Server**.
+- 🔭 I’m a senior software / GenAI engineer currently building AI systems and apps in **.NET, TypeScript, SQL Server, and Snowflake**.
 - 🌱 I’m currently learning **Rust**.
 - 😄 Pronouns: **he/him**.
 - ⚡ Fun fact: I used to be a lawyer!
