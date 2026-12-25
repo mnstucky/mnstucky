@@ -1,8 +1,7 @@
 # Hi, I'm Matt. 👋
 
-- 🔭 I’m a senior software / GenAI engineer currently building AI systems and apps in **.NET, TypeScript, SQL Server, and Snowflake**.
-- 🌱 I’m currently learning **Rust**.
-- 😄 Pronouns: **he/him**.
+- 🔭 I’m a senior software / GenAI engineer currently building AI systems and apps in **.NET, TypeScript, SQL Server, and Snowflake**, and I’m leveraging **OpenAI models and Microsoft Agent Framework** in my AI systems.
+- 🌱 I’m currently building a Tabletop RPG system for Cypher System.
 - ⚡ Fun fact: I used to be a lawyer!
 \
 \
